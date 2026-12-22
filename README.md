@@ -1,16 +1,73 @@
-# React + Vite
+📚 StudyFlow – Student Productivity & Study Management
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive student productivity web application built with React. StudyFlow helps students organize their academic activities, manage tasks, track study goals, and monitor their learning progress in one place.
 
-Currently, two official plugins are available:
+✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- 📊 Dashboard – View your study progress and daily activities.
+- ✅ My Tasks – Organize and manage study tasks.
+- 📅 Calendar – Plan and manage your study schedule.
+- 🎯 Study Goals – Set and track personal learning goals.
+- 📈 Analytics – Monitor study time, task completion, and progress.
+- ⚙️ Settings – Manage application preferences.
 
-## React Compiler
+🛠️ Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Vite
+- Git & GitHub
+- Visual Studio Code
 
-## Expanding the ESLint configuration
+📸 Application Preview
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Dashboard
+
+Add your StudyFlow dashboard screenshot here.
+
+"StudyFlow Dashboard" (public/studyflow-dashboard.png)
+
+🚀 Installation & Setup
+
+Follow these steps to run StudyFlow locally.
+
+1. Clone the repository
+
+git clone https://github.com/fathimahasna-dev/StudyFlow.git
+
+2. Navigate to the project folder
+
+cd StudyFlow
+
+3. Install dependencies
+
+npm install
+
+4. Start the development server
+
+npm run dev
+
+5. Open in your browser
+
+http://localhost:5173
+
+🎯 Project Objective
+
+The main objective of StudyFlow is to help students improve their productivity through better study planning, task organization, goal tracking, and progress monitoring.
+
+👩‍💻 Developer
+
+Fathima Hasna
+
+Management & Information Technology Undergraduate
+South Eastern University of Sri Lanka
+
+- GitHub: https://github.com/fathimahasna-dev
+
+---
+
+⭐ If you find this project interesting, feel free to explore the repository!
+
+StudyFlow – Plan Better. Study Smarter. Achieve More.
